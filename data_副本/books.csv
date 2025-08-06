@@ -1,0 +1,114 @@
+BookID,Title,Author,Year,Publisher,Subject,TotalCopies,AvailableCopies
+B1000,The Great Gatsby,F. Scott Fitzgerald,1872,Publisher A,Literature,4,4
+B1001,To Kill a Mockingbird,Harper Lee,1973,Publisher B,Literature,2,1
+B1002,1984,George Orwell,1975,Publisher C,Literature,3,4
+B1003,Pride and Prejudice,Jane Austen,1972,Publisher D,Classic,2,2
+B1004,The Catcher in the Rye,J.D. Salinger,1920,Publisher E,History,4,3
+B1005,The Hobbit,J.R.R. Tolkien,1910,Publisher F,Literature,5,4
+B1006,Fahrenheit 451,Ray Bradbury,1885,Publisher G,Literature,5,2
+B1007,Jane Eyre,Charlotte Brontë,1897,Publisher H,Classic,4,1
+B1008,Moby Dick,Herman Melville,1901,Publisher I,History,4,1
+B1009,War and Peace,Leo Tolstoy,1870,Publisher J,Literature,3,2
+B1010,Animal Farm,George Orwell,1919,Publisher K,Philosophy,5,3
+B1011,Brave New World,Aldous Huxley,1915,Publisher L,Philosophy,5,4
+B1012,Wuthering Heights,Emily Brontë,1965,Publisher M,Literature,5,2
+B1013,Crime and Punishment,Fyodor Dostoevsky,1932,Publisher N,History,5,2
+B1014,The Odyssey,Homer,2001,Publisher O,History,3,3
+B1015,The Brothers Karamazov,Fyodor Dostoevsky,1889,Publisher P,Philosophy,3,2
+B1016,Don Quixote,Miguel de Cervantes,2009,Publisher Q,Fiction,2,2
+B1017,A Tale of Two Cities,Charles Dickens,1884,Publisher R,Fiction,3,3
+B1018,Great Expectations,Charles Dickens,1960,Publisher S,Fiction,2,1
+B1019,Les Misérables,Victor Hugo,1930,Publisher T,Philosophy,2,3
+B1020,The Great Gatsby,F. Scott Fitzgerald,1892,Publisher U,Fiction,2,4
+B1021,To Kill a Mockingbird,Harper Lee,1907,Publisher V,Philosophy,5,3
+B1022,1984,George Orwell,1886,Publisher W,Literature,2,3
+B1023,Pride and Prejudice,Jane Austen,1861,Publisher X,Philosophy,5,1
+B1024,The Catcher in the Rye,J.D. Salinger,1853,Publisher Y,Fiction,3,2
+B1025,The Hobbit,J.R.R. Tolkien,1902,Publisher Z,Classic,3,3
+B1026,Fahrenheit 451,Ray Bradbury,1987,Publisher A,Classic,4,3
+B1027,Jane Eyre,Charlotte Brontë,1969,Publisher B,Philosophy,3,2
+B1028,Moby Dick,Herman Melville,2016,Publisher C,Literature,2,4
+B1029,War and Peace,Leo Tolstoy,1852,Publisher D,History,2,4
+B1030,Animal Farm,George Orwell,2015,Publisher E,Literature,5,2
+B1031,Brave New World,Aldous Huxley,1928,Publisher F,Philosophy,4,4
+B1032,Wuthering Heights,Emily Brontë,1878,Publisher G,Fiction,5,1
+B1033,Crime and Punishment,Fyodor Dostoevsky,1992,Publisher H,Literature,4,2
+B1034,The Odyssey,Homer,1941,Publisher I,History,5,3
+B1035,The Brothers Karamazov,Fyodor Dostoevsky,2010,Publisher J,Literature,3,4
+B1036,Don Quixote,Miguel de Cervantes,1871,Publisher K,Classic,3,2
+B1037,A Tale of Two Cities,Charles Dickens,1980,Publisher L,Philosophy,5,2
+B1038,Great Expectations,Charles Dickens,1892,Publisher M,History,2,4
+B1039,Les Misérables,Victor Hugo,1914,Publisher N,History,5,4
+B1040,The Great Gatsby,F. Scott Fitzgerald,1858,Publisher O,Fiction,3,3
+B1041,To Kill a Mockingbird,Harper Lee,2000,Publisher P,History,4,3
+B1042,1984,George Orwell,1968,Publisher Q,Philosophy,4,4
+B1043,Pride and Prejudice,Jane Austen,1979,Publisher R,Literature,4,2
+B1044,The Catcher in the Rye,J.D. Salinger,1897,Publisher S,Classic,3,4
+B1045,The Hobbit,J.R.R. Tolkien,1965,Publisher T,Literature,2,4
+B1046,Fahrenheit 451,Ray Bradbury,1947,Publisher U,Fiction,4,4
+B1047,Jane Eyre,Charlotte Brontë,1862,Publisher V,Classic,3,3
+B1048,Moby Dick,Herman Melville,1933,Publisher W,Philosophy,4,1
+B1049,War and Peace,Leo Tolstoy,1928,Publisher X,Classic,4,3
+B1050,Animal Farm,George Orwell,1985,Publisher Y,History,4,1
+B1051,Brave New World,Aldous Huxley,2011,Publisher Z,History,3,3
+B1052,Wuthering Heights,Emily Brontë,1997,Publisher A,Fiction,3,3
+B1053,Crime and Punishment,Fyodor Dostoevsky,1918,Publisher B,Fiction,5,3
+B1054,The Odyssey,Homer,1956,Publisher C,Classic,3,4
+B1055,The Brothers Karamazov,Fyodor Dostoevsky,1923,Publisher D,Philosophy,3,1
+B1056,Don Quixote,Miguel de Cervantes,2022,Publisher E,Fiction,5,4
+B1057,A Tale of Two Cities,Charles Dickens,1888,Publisher F,Philosophy,2,2
+B1058,Great Expectations,Charles Dickens,1933,Publisher G,Philosophy,4,1
+B1059,Les Misérables,Victor Hugo,1917,Publisher H,Classic,4,3
+B1060,The Great Gatsby,F. Scott Fitzgerald,1964,Publisher I,History,3,1
+B1061,To Kill a Mockingbird,Harper Lee,1920,Publisher J,History,3,1
+B1062,1984,George Orwell,1920,Publisher K,Philosophy,3,3
+B1063,Pride and Prejudice,Jane Austen,1947,Publisher L,Literature,4,2
+B1064,The Catcher in the Rye,J.D. Salinger,1915,Publisher M,Fiction,3,1
+B1065,The Hobbit,J.R.R. Tolkien,2017,Publisher N,Literature,3,3
+B1066,Fahrenheit 451,Ray Bradbury,1943,Publisher O,Philosophy,3,1
+B1067,Jane Eyre,Charlotte Brontë,1865,Publisher P,Literature,4,4
+B1068,Moby Dick,Herman Melville,1967,Publisher Q,History,3,2
+B1069,War and Peace,Leo Tolstoy,1876,Publisher R,Fiction,2,3
+B1070,Animal Farm,George Orwell,1923,Publisher S,Literature,3,4
+B1071,Brave New World,Aldous Huxley,1931,Publisher T,History,4,1
+B1072,Wuthering Heights,Emily Brontë,1964,Publisher U,Classic,5,4
+B1073,Crime and Punishment,Fyodor Dostoevsky,1877,Publisher V,Classic,3,2
+B1074,The Odyssey,Homer,2011,Publisher W,Classic,2,2
+B1075,The Brothers Karamazov,Fyodor Dostoevsky,2010,Publisher X,History,5,3
+B1076,Don Quixote,Miguel de Cervantes,1975,Publisher Y,Fiction,2,2
+B1077,A Tale of Two Cities,Charles Dickens,1977,Publisher Z,Fiction,4,2
+B1078,Great Expectations,Charles Dickens,1889,Publisher A,History,5,3
+B1079,Les Misérables,Victor Hugo,1965,Publisher B,Classic,5,4
+B1080,The Great Gatsby,F. Scott Fitzgerald,1977,Publisher C,Literature,5,4
+B1081,To Kill a Mockingbird,Harper Lee,1918,Publisher D,History,2,4
+B1082,1984,George Orwell,1930,Publisher E,Fiction,4,1
+B1083,Pride and Prejudice,Jane Austen,1989,Publisher F,Classic,5,1
+B1084,The Catcher in the Rye,J.D. Salinger,1898,Publisher G,Classic,5,4
+B1085,The Hobbit,J.R.R. Tolkien,1889,Publisher H,Classic,3,2
+B1086,Fahrenheit 451,Ray Bradbury,2014,Publisher I,Classic,2,3
+B1087,Jane Eyre,Charlotte Brontë,1896,Publisher J,Classic,5,2
+B1088,Moby Dick,Herman Melville,1895,Publisher K,Philosophy,5,3
+B1089,War and Peace,Leo Tolstoy,1989,Publisher L,History,3,4
+B1090,Animal Farm,George Orwell,1977,Publisher M,Philosophy,4,3
+B1091,Brave New World,Aldous Huxley,1881,Publisher N,Classic,4,2
+B1092,Wuthering Heights,Emily Brontë,1874,Publisher O,History,5,1
+B1093,Crime and Punishment,Fyodor Dostoevsky,1913,Publisher P,Philosophy,5,1
+B1094,The Odyssey,Homer,1895,Publisher Q,Literature,3,4
+B1095,The Brothers Karamazov,Fyodor Dostoevsky,1993,Publisher R,Fiction,5,2
+B1096,Don Quixote,Miguel de Cervantes,1937,Publisher S,History,2,3
+B1097,A Tale of Two Cities,Charles Dickens,1988,Publisher T,Literature,4,3
+B1098,Great Expectations,Charles Dickens,1916,Publisher U,Fiction,3,3
+B1099,Les Misérables,Victor Hugo,1929,Publisher V,History,5,4
+,B1100,www
+B1111,Still,Alice,2000,g,www,2,2
+B100002,Jva,Bob,2025,publie,programmin,3,3
+B2999,Jva,python,2025,www,c++,5,5
+B10086,ABC,JACK,2024,CBD,c++,2,2
+B1212,ABB,DAWANG,2022,CHINA,c++,3,2
+B1010,QWE,MARK,2000,CHINA,c++,3,4
+B1489,ASD,Frank,2001,CHINA,c++,5,4
+B5678,BBB,JEY,2012,CHINA,C++,5,5
+B1231,ABS,JJ,2015,CHINA,C++,4,4
+B9090,WEWE,QQ,2009,CHINA,C++,3,3
+B1233,VDV,JQK,2016,CHINA,C++,7,7
+B0909,ABCD,JACK,2000,CHINA,C++,4,4
